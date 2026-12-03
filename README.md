@@ -44,3 +44,12 @@ Hero: Hans Sebald Beham, *Hercules Killing the Lernean Hydra*, 1545 copperplate 
 Card vignettes: Bureau of Engraving and Printing banknote engravings, public domain (PD US Treasury), restored by Godot13 under CC BY-SA 3.0.
 
 Live: [hydra.peticila.ro](https://hydra.peticila.ro)
+
+## Sponsor
+
+Everything on this shelf is free. Sponsorships cover CI/CD compute and ongoing maintenance of my open-source work.
+
+- **$25/month:** your name and link in the README, plus priority triage on issues you file.
+- **$100/month:** your logo in the README, plus prioritized bug reports and feature requests.
+
+[Become a sponsor](https://github.com/sponsors/adrianpeticila)
